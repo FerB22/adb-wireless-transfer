@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1C22"/>
+      <stop offset="100%" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Cubo isométrico de compilación / paquete APK -->
+  <path d="M256 108 L384 180 L384 332 L256 404 L128 332 L128 180 Z" fill="none" stroke="url(#accent)" stroke-width="26" stroke-linejoin="round"/>
+  <path d="M128 180 L256 252 L384 180" fill="none" stroke="url(#accent)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 252 L256 404" fill="none" stroke="url(#accent)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="256" cy="252" r="22" fill="#34D399"/>
+</svg>

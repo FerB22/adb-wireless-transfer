@@ -1,0 +1,17 @@
+# Bitácora técnica local (no subir a repositorios remotos)
+Compendio_soluciones.md
+
+# Binarios compilados y accesos directos de Windows
+*.exe
+*.lnk
+
+# Configuración y estadísticas locales en tiempo de ejecución
+CompiladorAPK/config.txt
+CompiladorAPK/last_build_stats.txt
+*.log
+
+# Archivos temporales y de editores
+.vscode/
+.vs/
+Thumbs.db
+desktop.ini

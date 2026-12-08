@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad-bg-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111B33"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="grad-prompt-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="grad-wave-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect class="bg-plate" width="512" height="512" fill="url(#grad-bg-2)"/>
+  <!-- Chevrón grueso de terminal ADB -->
+  <path d="M 104 176 L 196 256 L 104 336" fill="none" stroke="url(#grad-prompt-2)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Guion bajo de cursor puenteando hacia la señal -->
+  <line x1="196" y1="336" x2="292" y2="336" stroke="#2563EB" stroke-width="38" stroke-linecap="round"/>
+  <!-- Ondas inalámbricas concéntricas formando puente -->
+  <path d="M 272 142 A 140 140 0 0 1 404 282" fill="none" stroke="url(#grad-wave-2)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M 272 204 A 82 82 0 0 1 346 282" fill="none" stroke="#38BDF8" stroke-width="30" stroke-linecap="round"/>
+  <circle cx="282" cy="274" r="20" fill="#06B6D4"/>
+</svg>
